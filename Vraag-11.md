@@ -16,12 +16,12 @@ e. A -T -A -M R <br/>
 - N  A  C  H  T
 - -J *  D -H -T
 
-**PEPPIE - KOKKIE = E -J E E ∗ ∗**
+**PEPPIE - KOKKIE = E -J E E ∗ ∗ **
 - P  E  P  P  I  E
 - K  O  K  K  I  E
 - E -J  E  E  *  *
 
-** WOEZEL - PIP
+** WOEZEL - PIP **
 - W  O  E  Z  E  L
 - P  I  P
 - G  F -K  Z  E  L 
