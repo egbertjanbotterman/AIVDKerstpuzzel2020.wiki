@@ -4,6 +4,7 @@ Opgave 21
 ?e7 20. ?f3 ?f5 21. ?xe5 ?d6 22. ?xg6+ ?f7 23. ?h5 ?e6 24. ?d1 ?h8 25. ?b2 ?a3 26. ?f4+ ?e5 27. ?c1 ?xc1+
 28. ?xc1 ?hc7 29. ?a1 ?g8 30. ?b2 ?g7 31. ?e2 ?d4 32. ?b5++ ?c5 33. ?d2 ?xh4 34. exd5 cxb5 35. axb5
 b6 36. ?e6+ ?xd5 37. ?e1 ?e8 38. Dd4#
+
 Vul op de vraagtekens P, L, T, D en K in.
 a. Beantwoord(3) bovenstaande vraag.
 b. Wie(1) is de zwartspeler?
