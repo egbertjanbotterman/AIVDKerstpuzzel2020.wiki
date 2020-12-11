@@ -1,3 +1,14 @@
+(2) deze opgave zijn duo’s van elkaar afgetrokken.
+Als DAG - NACHT = -J ∗ D -H -T en PEPPIE - KOKKIE = E -J E E ∗ ∗, wat zijn dan de volgende (alfabetisch
+gesorteerde) combi’s?
+a. G F -K Z E L
+b. ∗ -K ∗ D -O Q -T -R -A
+c. ∗ C G M B -K A D
+d. -K -C -N B ∗ ∗ ∗ ∗
+e. A -T -A -M R
+
+;---------------------------
+
 DAG - NACHT     = -J ∗ D -H -T 
 PEPPIE - KOKKIE = E -J E E ∗ ∗,
 
