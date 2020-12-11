@@ -12,9 +12,9 @@ e. A -T -A -M R
 DAG - NACHT     = -J ∗ D -H -T 
 PEPPIE - KOKKIE = E -J E E ∗ ∗
 
-D  A  G
-N  A  C  H  T
--J *  D -H -T
+`D  A  G`
+`N  A  C  H  T`
+`-J *  D -H -T`
 
 P  E  P  P  I  E
 K  O  K  K  I  E
