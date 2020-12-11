@@ -2,11 +2,11 @@
 Als DAG - NACHT = -J ∗ D -H -T en PEPPIE - KOKKIE = E -J E E ∗ ∗, wat zijn dan de volgende (alfabetisch
 gesorteerde) combi’s? <br/>
 
-a. G F -K Z E L <br/>
-b. ∗ -K ∗ D -O Q -T -R -A <br/>
-c. ∗ C G M B -K A D <br/>
+a. G F -K Z E L  -> Woesel en Pip<br/>
+b. ∗ -K ∗ D -O Q -T -R -A -> Ceasar en Cleopatra <br/>
+c. ∗ C G M B -K A D  -> Trinidad en Tobago <br/>
 d. -K -C -N B ∗ ∗ ∗ ∗ <br/>
-e. A -T -A -M R <br/>
+e. A -T -A -M R -> Water en Vuur <br/>
 <br/>
 ;---------------------------<br/>
 <br/>
