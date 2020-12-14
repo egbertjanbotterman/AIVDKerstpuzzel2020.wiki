@@ -1,6 +1,6 @@
 (2) deze opgave zijn duo’s van elkaar afgetrokken.<br/>
-Als DAG - NACHT = -J ∗ D -H -T en PEPPIE - KOKKIE = E -J E E ∗ ∗, wat zijn dan de volgende (alfabetisch
-gesorteerde) combi’s? <br/>
+Als DAG - NACHT = -J ∗ D -H -T en PEPPIE - KOKKIE = E -J E E ∗ ∗, wat zijn dan de volgende **(alfabetisch**
+**gesorteerde**) combi’s? <br/>
 
 a. G F -K Z E L  -> Woesel en Pip<br/>
 b. ∗ -K ∗ D -O Q -T -R -A -> Ceasar en Cleopatra <br/>
