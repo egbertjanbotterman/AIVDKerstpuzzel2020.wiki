@@ -21,7 +21,7 @@ Onderhanden:
 
 Nog niets aan gedaan:
 * Opgave 2 - Woordjes
-* Opgave 4 - Woordjes
+* Opgave 4 - Woordjes _**(Erratum van toepassing!)**_
 * Opgave 6 - Kleurtjes driehoekjes
 * Opgave 7 - Letters, lijstjes
 * Opgave 10 - Woordzoeker met dieren/planten? + kruiswoord
