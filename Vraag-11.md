@@ -8,6 +8,17 @@ c. ∗ C G M B -K A D  -> Trinidad en Tobago <br/>
 d. -K -C -N B ∗ ∗ ∗ ∗ -> ???? <br/>
 e. A -T -A -M R -> Water en Vuur <br/>
 <br/>
+
+Als we uitgaan van de alfabetische sortering dan is Woezel en Pip niet goed en moet dit een van de volgende worden:
+* A??zel & H??
+* B??zel & I??
+* C??zel & J??
+
+Voor d zijn de opties dan:
+* T???**** & I???****
+* U???**** & J???****
+* V???**** & K???****
+* W???**** & L???****
 ;---------------------------<br/>
 <br/>
 
