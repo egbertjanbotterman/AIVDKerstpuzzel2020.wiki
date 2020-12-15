@@ -13,6 +13,7 @@ Als we uitgaan van de alfabetische sortering dan is Woezel en Pip niet goed en m
 * A??zel & H??
 * B??zel & I??
 * C??zel & J??
+Dit gaat absoluut niet passen, omdat het eerste karakter een G(7) is en om die positief te krijgen moet het bovenste karakter dus > 7 zijn om hierop uit te komen dus minimaal een H, en die past weer niet onder Ceasar alfabetish).
 
 Voor d zijn de opties dan:
 * T???**** & I???****
