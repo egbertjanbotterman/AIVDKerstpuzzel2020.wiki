@@ -23,6 +23,10 @@ Onderhanden:
 |Tetris puzzel|-
 |-
 |?
+|[[Vraag-13]]
+|Het probleem|-
+|-
+|?
 |[[Vraag-14]]
 |Scrabble
 |-
