@@ -10,5 +10,5 @@ De opgave daarbij is "De sleutel is met zichzelf vercijferd."
 Tot zover heb ik er alle ciphers die ik ken op los gelaten en de beste oplossing tot nu toe is "LUCIFCRWF" met het Vigenere systeem.... maar uiteindelijk is dat dus ook nix.
 
 In ieder geval geprobeerd: 
-Ceasar, Playfair, Bifit, Trifit, Smithy, Vigenere, Autoclave, Beaufort, ADFVGX, Affine, Hill en een boel van hier https://www.dcode.fr/
+Ceasar, Playfair, Bifit, Trifit, Smithy, Vigenere, Autoclave, Beaufort, ADFVGX, Affine, Hill, Spiral, Skip, Skytale,Vernam, Redefence en een boel van hier https://www.dcode.fr/
 
