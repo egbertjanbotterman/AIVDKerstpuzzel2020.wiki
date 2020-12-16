@@ -64,7 +64,6 @@ Nog niets aan gedaan:
 * Opgave 2 - Woordjes
 * Opgave 4 - Woordjes _**(Erratum van toepassing!)**_
 * Opgave 6 - Kleurtjes driehoekjes
-* Opgave 7 - Letters, lijstjes _**(Olongren had een hint op twitter)**_
 * Opgave 10 - Woordzoeker met dieren/planten? + kruiswoord
 * Opgave 12 - Woordjes - vlinders
 * Opgave 13 - Lettercodes
