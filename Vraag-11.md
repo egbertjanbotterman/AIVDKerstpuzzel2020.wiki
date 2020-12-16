@@ -6,7 +6,7 @@ Erratum gepubliceerd door de AIVD: **Bij opgave 11 is onbedoeld de alfabetische 
 a. G F -K Z E L  -> Woesel en Pip<br/>
 b. ∗ -K ∗ D -O Q -T -R -A -> Ceasar en Cleopatra <br/>
 c. ∗ C G M B -K A D  -> Trinidad en Tobago <br/>
-d. -K -C -N B ∗ ∗ ∗ ∗ -> ???? <br/>
+d. -K -C -N B ∗ ∗ ∗ ∗ -> Elektron en Positron <br/>
 e. A -T -A -M R -> Water en Vuur <br/>
 <br/>
 
