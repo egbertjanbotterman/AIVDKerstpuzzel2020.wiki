@@ -1,9 +1,30 @@
 Welcome to the AIVDKerstpuzzel2020 github wiki!
 
 Inmiddels opgelost:
-* Opgave 1
-* Opgave 19
-* Opgave 29
+{|
+!Punten
+!Opgave
+!Gaat over
+|-
+|?
+|[[Vraag-1]]]
+|
+|-
+|2
+|[[Vraag-11]]
+| 
+|-
+|3
+|[[Vraag-19]]
+| 
+|-
+|?
+|[[Vraag-29]]
+|
+|-
+|?
+|Totaal punten
+|}
 
 Onderhanden:
 {|
@@ -71,13 +92,3 @@ Nog niets aan gedaan:
 * Thema
 * Codering onderaan (lijkt op opgave 15)
 
-{|
-!Punten
-!Opgave
-|-
-|?
-||1
-|-
-|3
-|19 
-|}
