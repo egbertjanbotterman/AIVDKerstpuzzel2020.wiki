@@ -4,12 +4,12 @@ serieus probleem vaststelde. Welk probleem?
 BDLMSS – EYIALP – LLJREO – ANLEN – NEG – YE
 
 
-;---------Doodle </br>
-BDLMSS – EYIALP – LLJREO – ANLEN – NEG – YE </br>
-</br>
-BDLMSS </br>
-EYIALP </br>
-LLJREO
+;---------Doodle <br/>
+BDLMSS – EYIALP – LLJREO – ANLEN – NEG – YE <br/>
+<br/>
+BDLMSS <br/>
+EYIALP <br/>
+LLJREO <br/>
 ANLEN
 NEG
 YE
