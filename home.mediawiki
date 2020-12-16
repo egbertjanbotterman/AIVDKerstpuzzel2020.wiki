@@ -39,6 +39,10 @@ Onderhanden:
 |Schaakpartij
 |-
 |?
+|[[Vraag-22]]
+|Slitherlink
+|-
+|?
 |[[Vraag-23]]
 |Logische spionnen
 |-
@@ -58,7 +62,6 @@ Nog niets aan gedaan:
 * Opgave 15 - Hashtag met puntjes 
 * Opgave 16 - grid met functies
 * Opgave 20 - Sudoku
-* Opgave 22 - Slitherlink?
 * Opgave 24 - Nummers
 * Opgave 25 - Trein met breuken
 * Opgave 26 - Kleurtjes blokjes
