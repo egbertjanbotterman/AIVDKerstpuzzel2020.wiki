@@ -29,4 +29,4 @@ b. Wie(1) is de zwartspeler?
 
 Huidige stelling: rn1q2n1/pp2k1br/2p2pbp/3pp2Q/P3P2P/1PNP4/2P2PP1/R1B1KBN1 w Q - 0 11
 
-TTDKTLTL
+TTDKTLTLPKPL
