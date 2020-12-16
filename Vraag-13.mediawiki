@@ -10,9 +10,9 @@ BDLMSS – EYIALP – LLJREO – ANLEN – NEG – YE <br/>
 BDLMSS <br/>
 EYIALP <br/>
 LLJREO <br/>
-ANLEN
-NEG
-YE
+ANLEN <br/>
+NEG <br/>
+YE <br/>
 
 BELANYDYL
 ;------------
