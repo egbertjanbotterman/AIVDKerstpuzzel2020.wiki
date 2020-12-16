@@ -1,0 +1,83 @@
+Welcome to the AIVDKerstpuzzel2020 github wiki!
+
+Inmiddels opgelost:
+* Opgave 1
+* Opgave 19
+* Opgave 29
+
+Onderhanden:
+{|
+!Punten
+!Vraag
+!Gaat over
+|-
+|?
+|[[Vraag-3]]
+|Associatie
+|-
+|?
+|[[Vraag-5]]
+|Rekenen andere base
+|-
+|?
+|[[Vraag-8]]
+|Honingraad puzzel
+|-
+|?
+|[[Vraag-9]]
+|Tetris puzzel|-
+|-
+|?
+|[[Vraag-14]]
+|Scrabble
+|-
+|?
+|[[Vraag-17]]
+|Roterend grid
+|-
+|?
+|[[Vraag-18]]
+|Toetsenbord
+|-
+|?
+|[[Vraag-21]]
+|Schaakpartij
+|-
+|?
+|[[Vraag-23]]
+|Logische spionnen
+|-
+|?
+|[[Vraag-27]]
+|Woorden
+|}
+
+Nog niets aan gedaan:
+* Opgave 2 - Woordjes
+* Opgave 4 - Woordjes _**(Erratum van toepassing!)**_
+* Opgave 6 - Kleurtjes driehoekjes
+* Opgave 7 - Letters, lijstjes
+* Opgave 10 - Woordzoeker met dieren/planten? + kruiswoord
+* Opgave 12 - Woordjes - vlinders
+* Opgave 13 - Lettercodes
+* Opgave 15 - Hashtag met puntjes 
+* Opgave 16 - grid met functies
+* Opgave 20 - Sudoku
+* Opgave 22 - Slitherlink?
+* Opgave 24 - Nummers
+* Opgave 25 - Trein met breuken
+* Opgave 26 - Kleurtjes blokjes
+* Opgave 28 - Nummerreeksen
+* Thema
+* Codering onderaan (lijkt op opgave 15)
+
+{|
+!Punten
+!Opgave
+|-
+|?
+||1
+|-
+|3
+|19 
+|}
