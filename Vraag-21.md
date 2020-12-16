@@ -20,8 +20,11 @@ b. Wie(1) is de zwartspeler?
 6. a4 d5 
 7. Tg3 Lf5 
 8. Txg7+ Lxg7 
-9. Pc3 Kf8 ; loper, koning en queen kunnen voor zwart naar f8
+; loper, koning en queen kunnen voor zwart naar f8
+; Koning:
+9. Pc3 Kf8 
 10. Pf3 Lg6
+
 11. b3 c6 
 
 Huidige stelling: rn1q2n1/pp2k1br/2p2pbp/3pp2Q/P3P2P/1PNP4/2P2PP1/R1B1KBN1 w Q - 0 11
