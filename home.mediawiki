@@ -1,31 +1,5 @@
 Welcome to the AIVDKerstpuzzel2020 github wiki!
 
-Inmiddels opgelost:
-{|class="mw-collapsible wikitable"
-!Punten
-!Opgave
-!Gaat over
-|-
-|3
-|[[Vraag-1]]
-| Plaatjes kerstfiguren
-|-
-|2
-|[[Vraag-11]]
-| Duo's (letters van elkaar aftrekken)
-|-
-|3
-|[[Vraag-19]]
-| Mini-sudoku jigoku kakuro en doorloper
-|-
-|2
-|[[Vraag-29]]
-|Gekleurde sterren
-|-
-|10
-|Totaal punten
-|}
-
 Onderhanden:
 {|
 !Punten
@@ -91,4 +65,30 @@ Nog niets aan gedaan:
 * Opgave 28 - Nummerreeksen
 * Thema
 * Codering onderaan (lijkt op opgave 15)
+
+Inmiddels opgelost:
+{|class="mw-collapsible wikitable"
+!Punten
+!Opgave
+!Gaat over
+|-
+|3
+|[[Vraag-1]]
+| Plaatjes kerstfiguren
+|-
+|2
+|[[Vraag-11]]
+| Duo's (letters van elkaar aftrekken)
+|-
+|3
+|[[Vraag-19]]
+| Mini-sudoku jigoku kakuro en doorloper
+|-
+|2
+|[[Vraag-29]]
+|Gekleurde sterren
+|-
+|10
+|Totaal punten
+|}
 
