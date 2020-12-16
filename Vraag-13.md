@@ -3,17 +3,16 @@ voor één van de puzzelmakers in een innige omhelzing met vrienden, waarna de g
 serieus probleem vaststelde. Welk probleem?
 BDLMSS – EYIALP – LLJREO – ANLEN – NEG – YE
 
-<code>
-;---------Doodle
-BDLMSS – EYIALP – LLJREO – ANLEN – NEG – YE
 
-BDLMSS – 
-EYIALP – 
-LLJREO – 
-ANLEN – 
-NEG – 
-YE
+`;---------Doodle`
+`BDLMSS – EYIALP – LLJREO – ANLEN – NEG – YE`
 
-BELANYDYL
-;------------
-</code>
+`BDLMSS – `
+`EYIALP – `
+`LLJREO – `
+`ANLEN – `
+`NEG – `
+`YE`
+
+`BELANYDYL`
+`;------------`
