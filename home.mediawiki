@@ -1,7 +1,7 @@
 Welcome to the AIVDKerstpuzzel2020 github wiki!
 
 Inmiddels opgelost:
-{|
+{|class="mw-collapsible wikitable"
 !Punten
 !Opgave
 !Gaat over
