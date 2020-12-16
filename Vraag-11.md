@@ -12,6 +12,10 @@ e. A -T -A -M R -> Water en Vuur <br/>
 
 ;---------------------------<br/>
 <br/>
+Opgave D: kan niet 'binnen' de alfabethische volgorde want beginletter moet liggen tussen A-O.
+
+;---------------------------<br/>
+<br/>
 
 DAG - NACHT     = -J ∗ D -H -T 
 - D  A  G
