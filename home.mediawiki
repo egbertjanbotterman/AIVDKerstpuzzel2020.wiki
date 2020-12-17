@@ -25,11 +25,13 @@ Onderhanden:
 |-
 |?
 |[[Vraag-9]]
-|Tetris puzzel|-
+|Tetris puzzel
+|-
 |-
 |?
 |[[Vraag-13]]
-|Het probleem|-
+|Het probleem
+|-
 |-
 |?
 |[[Vraag-14]]
