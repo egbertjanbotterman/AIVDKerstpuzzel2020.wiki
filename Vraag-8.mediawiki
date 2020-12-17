@@ -11,4 +11,6 @@ Tot zover heb ik er alle ciphers die ik ken op los gelaten en de beste oplossing
 
 In ieder geval geprobeerd: 
 Ceasar, Playfair, Bifit, Trifit, Smithy, Vigenere, Autoclave, Beaufort, ADFVGX, Affine, Hill, Spiral, Skip, Skytale,Vernam, Redefence en een boel van hier https://www.dcode.fr/
+Ook heb ik als sleutel het woord "oplossing" geprobeerd.
+Misschien moet het woord sleutel nog geprobeerd worden, maar ik ga er eigenlijk van uit dat het te gebruiken woord overeenkomt met de plaintext. Daarom denk ik (gezien de ciphers die het meest zinvol lijken) dat het aantal letters gelijk blijft: 9.
 
