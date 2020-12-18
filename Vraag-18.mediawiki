@@ -1,3 +1,13 @@
+Oplossing: 
+* Je begint op het vlakje links boven de Y en daarvandaan verplaats je conform de opgegeven cijfers als volgt:
+** bij 1 recht naar boven, bij 2 schuin rechts naar boven, bij 3 schuin rechts naar beneden, bij 4 recht naar beneden, bij 5 schuin links naar beneden bij 6 schuin links naar boven.
+Op die manier krijg je een route die de vakjes op volgorde aanraakt: bij de 0 neem je de letter die in dat vakje hoort over naar de tekst. 
+Met een substitutie ontcijfer je vervolgens per vakje de volgende quote van Epictetus:
+
+ “Neem eens aan dat een ander jouw lichaam aan een willekeurige voorbijganger ter beschikking stelt. Je zou in dat geval hoogst verontwaardigd zijn. Maar je acht je niet te min om zelf je geest door de eerste de beste te laten beïnvloeden, doordat je volledig van slag en diep geschokt bent als mensen je beledigen.”
+</br>
+Nu hebben we de oplossing van A en hoeven we alleen nog maar het toestenbord aan te helen en kerstpuzzel te gaat tikken :)
+
 Huidige werktheorie: de cijfers 1-6 geven een zijde van de hexagon weer, de 0 geeft een druk op de letter weer. Dus voorbeeld: 
 134: ga van de huidige positie over zijde 1 naar de volgende hexagon, dan over zijde 3 naar de volgende, dan over zijde 4 naar de volgende en tik deze letter.
 
