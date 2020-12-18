@@ -1,3 +1,10 @@
+Huidige werktheorie: de cijfers 1-6 geven een zijde van de hexagon weer, de 0 geeft een druk op de letter weer. Dus voorbeeld: 
+134: ga van de huidige positie over zijde 1 naar de volgende hexagon, dan over zijde 3 naar de volgende, dan over zijde 4 naar de volgende en tik deze letter.
+
+Aannames: 
+* de bovenste zijde is 6 en er wordt rechtsom geteld.
+* het begin hexagon zal wel duidelijk worden tijdens het puzzelen (hoop ik)
+
 Puzzel zegt:
 
 04500402306600120603443011610040443066501122056044333066001204430116104
