@@ -23,3 +23,5 @@ Het toestenbord heeft 7 blokjes naast elkaar (geschakeld 4/3) en 4 rijen boven e
 Al bekeken:
 * Coordinaten paren dus 04 (rij 0 kolom 4) 50 (rij 5 kolom 0) lukt niet want dan kom je al heel snel 66 tegen, en er zijn geen 6 rijen.
 * Ervan uitgaande dat een 0 steeds een "spatie" of "nieuw karakter" ofwel "pijltje naar rechts" geeft gaat op dezelfde manier mis, je komt 66 tegen.
+
+De blokjes zijn honingraten, het kan ook zijn dat iedere zijkant een nummer vertoont en dat je zo een route krijgt van waar je bent naar de volgende letter. De rol van de 0 daarin is nog niet zo duidelijk....er komen meer 0 naast elkaar voor.
