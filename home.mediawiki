@@ -41,10 +41,6 @@ Onderhanden:
 |[[Vraag-17]]
 |Roterend grid
 |-
-|?
-|[[Vraag-18]]
-|Toetsenbord
-|-
 |4
 |[[Vraag-21]]
 |Schaakpartij
@@ -94,6 +90,10 @@ Inmiddels opgelost:
 | Duo's (letters van elkaar aftrekken)
 |-
 |3
+|[[Vraag-18]]
+|Toetsenbord
+|-
+|3
 |[[Vraag-19]]
 | Mini-sudoku jigoku kakuro en doorloper
 |-
@@ -101,7 +101,7 @@ Inmiddels opgelost:
 |[[Vraag-29]]
 |Gekleurde sterren
 |-
-|10
+|13
 |Totaal punten
 |}
 
