@@ -17,6 +17,8 @@ Puzzel zegt:
 66610340110554402323230665021210565604433301206550120660443330116103056
 0344306501012060440120443020656033012065502210455050222320656650340120
 
+Als het gerelateerd is aan de posities op het toetsenbord dan is eea 0-based.
+
 Het toestenbord heeft 7 blokjes naast elkaar (geschakeld 4/3) en 4 rijen boven elkaar
 Al bekeken:
 * Coordinaten paren dus 04 (rij 0 kolom 4) 50 (rij 5 kolom 0) lukt niet want dan kom je al heel snel 66 tegen, en er zijn geen 6 kolommen.
