@@ -23,8 +23,8 @@ Polybiusvierkant!
 |R1L2
 |Als R3R3 en ik allebei spion zijn, dan is WK24 een dubbelagent.
 |S
-|#NA
-|#NA
+|FOUT
+|FOUT
 |D
 |-
 |R3R3
