@@ -4,8 +4,42 @@ C D F G L <br/>
 M P Q R U <br/>
 V W X Y Z <br/>
 Polybiusvierkant!
+	
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+!-
+|Medewerkers R1L2 en R3R3 geven de volgende verklaringen, WK24 zwijgt:
+|
+|
+|
+|
+|-
+|WK24
+|D
+|
+|?
+|
+|?
+|-
+|R1L2
+|Als R3R3 en ik allebei spion zijn, dan is WK24 een dubbelagent.
+|S
+|#NA
+|#NA
+|D
+|-
+|R3R3
+|R1L2 is een spion.
+|S
+|D
+|D
+|D
+|-
+}
 
-- Medewerkers R1L2 en R3R3 geven de volgende verklaringen, WK24 zwijgt:
-R1L2: Als R3R3 en ik allebei spion zijn, dan is WK24 een dubbelagent.
-R3R3: R1L2 is een spion.
-
+	
