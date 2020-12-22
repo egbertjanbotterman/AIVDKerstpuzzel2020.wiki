@@ -5,6 +5,7 @@ M P Q R U <br/>
 V W X Y Z <br/>
 Polybiusvierkant!
 	
+
 {|
 !Wie
 !Zegt
@@ -39,4 +40,37 @@ Polybiusvierkant!
 |colspan="5"|We weten nog nix R1L2 en R3R3 kunnen of spion of dubbelspion zijn, en WK24 is of dubbelspion of onbekend
 |}
 
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+|-
+|WR15
+|Als mijn collega K2O1 een spion is, dan is K2N3 een dubbelagent.
+|S
+|S
+|D
+|D
+|-
+|K2O1
+|Als mijn collega WR15 een dubbelagent is, dan is K2N3 een dubbelagent.
+|S
+|D
+|S
+|D
+|-
+|K2N3
+|
+|D
+|?
+|D
+|?
+|
+|-
+|Conclusie
+|colspan="5"|Wederom niets....
+|}
 	
