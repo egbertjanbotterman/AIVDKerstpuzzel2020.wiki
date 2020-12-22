@@ -12,16 +12,10 @@ Polybiusvierkant!
 !Als 1 waar is en 2 niet waar
 !Als 2 waar is en 1 niet waar
 !Als beide niet waar zijn
-!-
-|Medewerkers R1L2 en R3R3 geven de volgende verklaringen, WK24 zwijgt:
-|
-|
-|
-|
 |-
 |WK24
-|D
 |
+|D
 |?
 |
 |?
@@ -39,7 +33,6 @@ Polybiusvierkant!
 |D
 |D
 |D
-|-
-}
+|}
 
 	
