@@ -34,7 +34,6 @@ Polybiusvierkant!
 |D
 |D
 |D
-|
 |-
 |Conclusie
 |colspan="5"|We weten nog nix R1L2 en R3R3 kunnen of spion of dubbelspion zijn, en WK24 is of dubbelspion of onbekend
@@ -68,9 +67,40 @@ Polybiusvierkant!
 |?
 |D
 |?
-|
 |-
 |Conclusie
 |colspan="5"|Wederom niets....
 |}
-	
+
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+|-
+|R4R2
+|Als minstens één van ons twee een spion is, dan is WK12 een dubbelagent.
+|S
+|S
+|D
+|D
+|-
+|K4O3
+|Als een van ons twee een dubbelagent is, dan is WK12 een dubbelagent.
+|S
+|D
+|S
+|D
+|-
+|WK12
+|
+|D
+|D
+|D
+|?
+|-
+|Conclusie
+|colspan="5"|Wederom niets....
+|}
