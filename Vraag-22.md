@@ -1,4 +1,5 @@
 https://en.wikipedia.org/wiki/Slitherlink#Solution_methods
+Beginnen bij A?
 
 Volgens de juniorpuzzel:
 
