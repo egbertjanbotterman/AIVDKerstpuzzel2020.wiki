@@ -1,4 +1,4 @@
-https://nl.wikipedia.org/wiki/Kamertje_verhuren_(puzzel)
+https://en.wikipedia.org/wiki/Slitherlink#Solution_methods
 
 Volgens de juniorpuzzel:
 
