@@ -1,3 +1,5 @@
+https://nl.wikipedia.org/wiki/Kamertje_verhuren_(puzzel)
+
 Volgens de juniorpuzzel:
 
 Zoals Amerigo en Ozosnel bij 5 december horen en Rudolf bij 25 december, zijn we in deze
