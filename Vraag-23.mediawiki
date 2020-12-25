@@ -127,8 +127,8 @@ Polybiusvierkant!
 |FOUT
 |Beleidsmedewerker (liegt)
 |-
-|Conclusie: Beide liegen!
-|colspan="5"|
+|Conclusie: 
+|colspan="5"|Beide liegen!
 |}
 
 {|
