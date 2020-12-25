@@ -49,7 +49,7 @@ Onderhanden:
 |[[Vraag-22]]
 |Slitherlink
 |-
-|?
+|4
 |[[Vraag-23]]
 |Logische spionnen
 |-
