@@ -104,3 +104,55 @@ Polybiusvierkant!
 |Conclusie
 |colspan="5"|Wederom niets....
 |}
+
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+|-
+|WK51 (v)
+|We zijn allebei beleidsmedewerker.
+|FOUT
+|FOUT
+|FOUT
+|Manager (liegt)
+|-
+|WK53 (m)
+|Dat klopt!
+|FOUT
+|FOUT
+|FOUT
+|Beleidsmedewerker (liegt)
+|-
+|Conclusie: Beide liegen!
+|colspan="5"|
+|}
+
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+|-
+|
+|
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|
+|
+|-
+|Conclusie
+|colspan="5"|
+|}
