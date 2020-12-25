@@ -140,6 +140,58 @@ K3O2? K3N2? K402? Chemische knal-verbindingen?
 !Als 2 waar is en 1 niet waar
 !Als beide niet waar zijn
 |-
+|WR42
+|Ik ben een dubbelagent en/of een spion heeft naar de pers gelekt.
+|D
+|S
+|D
+|S
+|-
+|K3O2
+|Er is niet naar de pers gelekt.
+|S
+|D
+|S
+|D
+|-
+|Conclusie
+|colspan="5"|Geen conclusie
+|}
+
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+|-
+|R5R2
+|Ik heb niet naar de pers gelekt.
+|S
+|S
+|D
+|D
+|-
+|R3L2
+|Een van ons twee is een spion en een van ons is een dubbelagent.
+|FOUT
+|FOUT
+|S
+|D
+|-
+|Conclusie
+|colspan="5"|R5R2 is in ieder geval een dubbelagent
+|}
+
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+|-
 |
 |
 |
