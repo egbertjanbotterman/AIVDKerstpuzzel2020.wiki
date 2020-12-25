@@ -218,19 +218,19 @@ K3O2? K3N2? K402? Chemische knal-verbindingen?
 !Als 2 waar is en 1 niet waar
 !Als beide niet waar zijn
 |-
-|
-|
-|
-|
-|
-|
+|K3N2
+|Mijn partner is een spion.
+|Waarheid
+|FOUT
+|FOUT
+|Leugen
 |-
-|
-|
-|
-|
-|
-|
+|K4O2
+|We zijn beiden spion.
+|Waarheid
+|FOUT
+|FOUT
+|Leugen
 |-
 |Conclusie
 |colspan="5"|
