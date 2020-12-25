@@ -192,6 +192,32 @@ K3O2? K3N2? K402? Chemische knal-verbindingen?
 !Als 2 waar is en 1 niet waar
 !Als beide niet waar zijn
 |-
+|WR23
+|We zijn allebei dubbelagenten.
+|FOUT
+|FOUT
+|Liegt
+|Liegt
+|-
+|WR14
+|Dat is niet waar!
+|FOUT
+|FOUT
+|Waarheid
+|FOUT
+|-
+|Conclusie
+|colspan="5"|WR23 liegt en is dus een Dubbelspion (m) of een Spion (v), WR14 vertelt de waarheid en is dus een Dubbelspion (v) of een Spion (m), verder geen indicatie van geslacht helaas
+|}
+
+{|
+!Wie
+!Zegt
+!Als beide beweringen waar zijn
+!Als 1 waar is en 2 niet waar
+!Als 2 waar is en 1 niet waar
+!Als beide niet waar zijn
+|-
 |
 |
 |
