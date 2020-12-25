@@ -247,4 +247,5 @@ TQNHMPBWVSQPLZCUQUNHZCEO
 KUCQKIRCVGHKCTZTNWUWZCZP
 LTQFGFBWUVHALF
 
-Ik probeer um met playfair
+Met playfair en opgegeven polybius worden de 1e 3 regels ontcijfert: "Je hebt een eerste stap gemaakt hier na volgt cijfertekst met een andere sleutel"
+De laatste 4 rijen hebben dus een ander vierkant nodig.
