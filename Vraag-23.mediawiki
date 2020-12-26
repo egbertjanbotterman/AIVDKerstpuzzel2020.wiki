@@ -248,4 +248,20 @@ KUCQKIRCVGHKCTZTNWUWZCZP
 LTQFGFBWUVHALF
 
 Met playfair en opgegeven polybius worden de 1e 3 regels ontcijfert: "Je hebt een eerste stap gemaakt hier na volgt cijfertekst met een andere sleutel"
-De laatste 4 rijen hebben dus een ander vierkant nodig.
+De laatste 4 rijen hebben dus een ander vierkant nodig en dat vierkant moet gebaseerd zijn op die spionnen. 
+Op dit moment heb ik 2 gedachten:
+* De letters op volgorde waarin ze voorbij komen, of
+* De letters op de positie van het nummer wat er achter staat 
+  (dat is alleen wat ingewikkeld bij WR14, is dat de W op 1 en de R op 4 (dan had ik aanwijzing W1R4 verwacht) of de W op zijn normale plaats en de R op 14? Maar wat doen we in dat laatste geval met WR42? Misschien Rij 4 kolom 2? Of kolom 4 Rij 2?
+
+De nu gevonden mogelijke spionnen zijn, op volgorde van verschijnen:
+* R1L2 && R3R3
+* WR15
+* K2O1
+* R4R2
+* K4O3
+* WR42
+* K3O2
+* R5R2 || R3L2
+* WR14
+* K3N2 || K4O2
