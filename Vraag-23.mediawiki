@@ -265,3 +265,5 @@ De nu gevonden mogelijke spionnen zijn, op volgorde van verschijnen (geeft 1536 
 * R5R2 || R3L2
 * WR14
 * K3N2 || K4O2
+
+* Alle opties van bovenstaande posities doorgerekend op basis van de letters en positie van de cijfers (WR42 uitgesloten als verrader) dit levert niets op.
