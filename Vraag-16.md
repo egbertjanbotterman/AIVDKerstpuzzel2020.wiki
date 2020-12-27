@@ -7,7 +7,7 @@ a) In één van de twee verhalen citeerde Enrico Johnny toen hij een vrije man e
 
 Lied van Enrico Marcia over "Johnny" (Hallyday), Et Johnny chante l'amour?
 
-Misschien is Johnny Hallyday het antwoord wel? Wat laat Enrico Johnny hier "zeggen" op 2:48???? https://youtu.be/Dxu4EG51pP8?t=165
+Is Johnny Hallyday het antwoord? Wat laat Enrico Johnny hier "zeggen" op 2:48???? https://youtu.be/Dxu4EG51pP8?t=165
 Tekst beter analyseren? (Is in frans en google translate in deze nogal vaag hier en daar?)
 
-
+_"Allez, chante mon frère, chante, chante!"?_ (Kom op! Zing mijn broer, zing, zing!)
