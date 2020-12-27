@@ -3,9 +3,11 @@
 _De radioactieve stralingen behoren tot drie soorten: α, β en γ straling. Bij β straling onderscheid men nog β− en β+ straling._
 https://ingangsexamen-geneeskunde.be/training-sheet/natuurlijke-radioactiviteit-aard-eigenschappen-alfa-beta-gammastraling/
 
-a) In één van de twee verhalen citeerde Enrico Johnny toen hij een vrije man een lesje leerde. Wie is de vrije man die het volgens Enrico allemaal te complex maakte? (Misschien is Johnny Hallyday is de vrije man, die het allemaal te complex maakte voor zichzelf?)
+a) In één van de twee verhalen citeerde Enrico Johnny toen hij een vrije man een lesje leerde. Wie is de vrije man die het volgens Enrico allemaal te complex maakte?
 
-Lied van Enrico Marcia over "Johnny" (Hallyday), Et Johnny chante l'amour? (Ook een album)
+Lied van Enrico Marcia over "Johnny" (Hallyday), Et Johnny chante l'amour?
+
+Misschien is Johnny Hallyday het antwoord wel? Wat laat Enrico Johnny hier "zeggen" op 2:48???? https://youtu.be/Dxu4EG51pP8?t=165
 Tekst beter analyseren? (Is in frans en google translate in deze nogal vaag hier en daar?)
-https://www.youtube.com/watch?v=Dxu4EG51pP8
+
 
