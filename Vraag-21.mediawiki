@@ -15,6 +15,8 @@ Pe7 20. Pf3 Pf5 21. Pxe5 Dd6 22. Pxg6+ Kf7 23. Lh5 Ke6 24. Kd1 Lh8 25. Lb2 Da3 2
 28. Dxc1 Thc7 29. Ta1 Tg8 30. Db2 Lg7 31. Ke2 Kd4 32. Pb5++ Kc5 33. Kd2 Pxh4 34. exd5 cxb5 35. axb5
 b6 36. Pe6+ Kxd5 37. Te1 Te8 38. Dd4#
 
+FEN eindpositie : 4r3/p1r3b1/1p2Np1p/1P1k3B/3Q3n/1P1P4/2PK1PP1/4R3 b - - 3 38
+
 ;-------------
 
 1. e4 e5 
