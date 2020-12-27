@@ -45,10 +45,6 @@ Onderhanden:
 |[[Vraag-17]]
 |Roterend grid
 |-
-|4
-|[[Vraag-21]]
-|Schaakpartij
-|-
 |?
 |[[Vraag-22]]
 |Slitherlink
@@ -101,11 +97,15 @@ Inmiddels opgelost:
 |[[Vraag-19]]
 | Mini-sudoku jigoku kakuro en doorloper
 |-
+|3(4)
+|[[Vraag-21]]
+|Schaakpartij
+|-
 |2
 |[[Vraag-29]]
 |Gekleurde sterren
 |-
-|13
+|16
 |Totaal punten
 |}
 
