@@ -8,7 +8,12 @@ b6 36. ?e6+ ?xd5 37. ?e1 ?e8 38. Dd4#
 Vul op de vraagtekens P, L, T, D en K in.
 a. Beantwoord(3) bovenstaande vraag.
 b. Wie(1) is de zwartspeler?
-
+--------------------------------------------
+1. e4 e5 2. h4 h6 3. Th3 Th7 4. d3 f6 5. Dh5+ Ke7 6. a4 d5 7. Tg3 Lf5 8. Txg7+ Lxg7 9. Pc3 Kf8 10. Df3 Lg6
+11. b3 c6 12. Kd2 Pa6 13. La3+ De7 14. Lb2 Dd6 15. Le2 Pb4 16. La3 Dc5 17. De3 Tc8 18. Kc1 Pa2+ 19. Txa2
+Pe7 20. Pf3 Pf5 21. Pxe5 Dd6 22. Pxg6+ Kf7 23. Lh5 Ke6 24. Kd1 Lh8 25. Lb2 Da3 26. Pf4+ Ke5 27. Lc1 Dxc1+
+28. Dxc1 Thc7 29. Ta1 Tg8 30. Db2 Lg7 31. Ke2 Kd4 32. Pb5++ Kc5 33. Kd2 Pxh4 34. exd5 cxb5 35. axb5
+b6 36. Pe6+ Kxd5 37. Te1 Te8 38. Dd4#
 
 ;-------------
 
