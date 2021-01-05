@@ -16,7 +16,10 @@ Pe7 20. Pf3 Pf5 21. Pxe5 Dd6 22. Pxg6+ Kf7 23. Lh5 Ke6 24. Kd1 Lh8 25. Lb2 Da3 2
 b6 36. Pe6+ Kxd5 37. Te1 Te8 38. Dd4#
 
 FEN eindpositie : 4r3/p1r3b1/1p2Np1p/1P1k3B/3Q3n/1P1P4/2PK1PP1/4R3 b - - 3 38
-
+De gevonden letters zijn achter elkaar: TTDKTLTLPKDLKPLDLDLPLDDTKPTPPPPDPKLKKLLDPKLDDTTTDLKKPKKPPKTT
+Gedecrypt met een ADFGX-cijfer: 
+NUMMERVIIFISVLADEKWIEISNRZEVEN?
+Google me that: 007: James Bond.
 ;-------------
 
 1. e4 e5 
