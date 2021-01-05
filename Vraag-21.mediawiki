@@ -19,7 +19,7 @@ FEN eindpositie : 4r3/p1r3b1/1p2Np1p/1P1k3B/3Q3n/1P1P4/2PK1PP1/4R3 b - - 3 38
 De gevonden letters zijn achter elkaar: TTDKTLTLPKDLKPLDLDLPLDDTKPTPPPPDPKLKKLLDPKLDDTTTDLKKPKKPPKTT
 Gedecrypt met een ADFGX-cijfer: 
 NUMMERVIIFISVLADEKWIEISNRZEVEN?
-Google me that: 007: James Bond.
+Google me that: 007: James Bond - From Russia with love gespeeld door Sean Connory.
 ;-------------
 
 1. e4 e5 
