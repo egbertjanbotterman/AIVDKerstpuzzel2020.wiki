@@ -97,7 +97,7 @@ Inmiddels opgelost:
 |[[Vraag-19]]
 | Mini-sudoku jigoku kakuro en doorloper
 |-
-|3(4)
+|4
 |[[Vraag-21]]
 |Schaakpartij
 |-
@@ -105,7 +105,7 @@ Inmiddels opgelost:
 |[[Vraag-29]]
 |Gekleurde sterren
 |-
-|16
+|17
 |Totaal punten
 |}
 
