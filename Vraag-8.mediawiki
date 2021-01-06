@@ -4,7 +4,7 @@ Ik heb er een visio (en PDF) voor gemaakt, nog onderhanden, het volgende is geda
 ** de volgorde van de letters worden bepaald door de bolletjes te beginnen op even over 12 uur en dan eindigend op 12 uur. 
 ** die letters zijn versleuteld met een ceasar cijfer en geven dan als oplossing "VRIJSTELLING"
 
-Met dezelfde methode vindt ik in de senior puzzel met de zwarte bolletjes de letters "GCIMIGIAA".
+Met dezelfde methode vindt ik in de senior puzzel met de zwarte bolletjes de letters "GCCIMIGIAAQG".
 De opgave daarbij is "De sleutel is met zichzelf vercijferd."
 
 Tot zover heb ik er alle ciphers die ik ken op los gelaten en de beste oplossing tot nu toe is "LUCIFCRWF" met het Vigenere systeem.... maar uiteindelijk is dat dus ook nix.
@@ -12,5 +12,5 @@ Tot zover heb ik er alle ciphers die ik ken op los gelaten en de beste oplossing
 In ieder geval geprobeerd: 
 Ceasar, Playfair, Bifit, Trifit, Smithy, Vigenere, Autoclave, Beaufort, ADFVGX, Affine, Hill, Spiral, Skip, Skytale,Vernam, Redefence en een boel van hier https://www.dcode.fr/
 Ook heb ik als sleutel het woord "oplossing" geprobeerd.
-Misschien moet het woord sleutel nog geprobeerd worden, maar ik ga er eigenlijk van uit dat het te gebruiken woord overeenkomt met de plaintext. Daarom denk ik (gezien de ciphers die het meest zinvol lijken) dat het aantal letters gelijk blijft: 9. Het is in ieder geval geen simpele subsitutie zoals Ceasar. Ik heb het letterpatroon losgelaten op het woordenboek en daar komt geen geldige optie uit, dat doet vermoeden dat een A op positie 8 een ander resultaat geeft dan een A op positie 9. Eerder VIgenre dan Ceasar encryptie dus.
+Misschien moet het woord sleutel nog geprobeerd worden, maar ik ga er eigenlijk van uit dat het te gebruiken woord overeenkomt met de plaintext. Daarom denk ik (gezien de ciphers die het meest zinvol lijken) dat het aantal letters gelijk blijft: 13. Het is in ieder geval geen simpele subsitutie zoals Ceasar. Ik heb het letterpatroon losgelaten op het woordenboek en daar komt geen geldige optie uit, dat doet vermoeden dat een A op positie 8 een ander resultaat geeft dan een A op positie 9. Eerder VIgenre dan Ceasar encryptie dus.
 
