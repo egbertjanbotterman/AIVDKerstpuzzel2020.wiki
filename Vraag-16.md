@@ -12,3 +12,6 @@ Tekst beter analyseren? (Is in frans en google translate in deze nogal vaag hier
 
 "Quote van Johnny" in het lied: _"Allez, chante mon frère, chante, chante!"?_ (Kom op! Zing mijn broer, zing, zing!)
 En dan gaat Enrico verder met: Envers et contre le temps. C'est ça le plus important (Tegen en tegen de klok in, dat is het belangrijkste) (sarcastisch/cynisch?)
+
+Hey Joe?
+https://www.youtube.com/watch?v=OUK5GVpWmaE&ab_channel=TRINIHDEZ
